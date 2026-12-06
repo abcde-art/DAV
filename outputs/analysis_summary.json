@@ -1,0 +1,1569 @@
+{
+  "dataset": {
+    "source_file": "city_day.csv",
+    "source_bytes": 2574056,
+    "source_rows": 29531,
+    "source_columns": 16,
+    "cleaned_rows": 29531,
+    "cleaned_columns_including_features": 21,
+    "cleaned_memory_bytes": 11656067,
+    "city_count": 26,
+    "date_min": "2015-01-01",
+    "date_max": "2020-07-01",
+    "cities": [
+      "Ahmedabad",
+      "Aizawl",
+      "Amaravati",
+      "Amritsar",
+      "Bengaluru",
+      "Bhopal",
+      "Brajrajnagar",
+      "Chandigarh",
+      "Chennai",
+      "Coimbatore",
+      "Delhi",
+      "Ernakulam",
+      "Gurugram",
+      "Guwahati",
+      "Hyderabad",
+      "Jaipur",
+      "Jorapokhar",
+      "Kochi",
+      "Kolkata",
+      "Lucknow",
+      "Mumbai",
+      "Patna",
+      "Shillong",
+      "Talcher",
+      "Thiruvananthapuram",
+      "Visakhapatnam"
+    ],
+    "source_dtypes": {
+      "City": "object",
+      "Date": "object",
+      "PM2.5": "float64",
+      "PM10": "float64",
+      "NO": "float64",
+      "NO2": "float64",
+      "NOx": "float64",
+      "NH3": "float64",
+      "CO": "float64",
+      "SO2": "float64",
+      "O3": "float64",
+      "Benzene": "float64",
+      "Toluene": "float64",
+      "Xylene": "float64",
+      "AQI": "float64",
+      "AQI_Bucket": "object"
+    },
+    "source_missing_values": {
+      "City": 0,
+      "Date": 0,
+      "PM2.5": 4598,
+      "PM10": 11140,
+      "NO": 3582,
+      "NO2": 3585,
+      "NOx": 4185,
+      "NH3": 10328,
+      "CO": 2059,
+      "SO2": 3854,
+      "O3": 4022,
+      "Benzene": 5623,
+      "Toluene": 8041,
+      "Xylene": 18109,
+      "AQI": 4681,
+      "AQI_Bucket": 4681
+    },
+    "aqi_above_500_count": 543,
+    "aqi_above_500_percentage": 2.185,
+    "aqi_mean_within_0_500": 153.346
+  },
+  "data_quality": {
+    "source_file": "city_day.csv",
+    "source_bytes": 2574056,
+    "source_shape": [
+      29531,
+      16
+    ],
+    "source_dtypes": {
+      "City": "object",
+      "Date": "object",
+      "PM2.5": "float64",
+      "PM10": "float64",
+      "NO": "float64",
+      "NO2": "float64",
+      "NOx": "float64",
+      "NH3": "float64",
+      "CO": "float64",
+      "SO2": "float64",
+      "O3": "float64",
+      "Benzene": "float64",
+      "Toluene": "float64",
+      "Xylene": "float64",
+      "AQI": "float64",
+      "AQI_Bucket": "object"
+    },
+    "source_missing_values": {
+      "City": 0,
+      "Date": 0,
+      "PM2.5": 4598,
+      "PM10": 11140,
+      "NO": 3582,
+      "NO2": 3585,
+      "NOx": 4185,
+      "NH3": 10328,
+      "CO": 2059,
+      "SO2": 3854,
+      "O3": 4022,
+      "Benzene": 5623,
+      "Toluene": 8041,
+      "Xylene": 18109,
+      "AQI": 4681,
+      "AQI_Bucket": 4681
+    },
+    "source_duplicate_rows": 0,
+    "standardized_duplicate_rows_removed": 0,
+    "exact_duplicates_removed": 0,
+    "invalid_date_rows_removed": 0,
+    "missing_city_rows_removed": 0,
+    "invalid_numeric_cells_coerced": {
+      "AQI": 0,
+      "PM2.5": 0,
+      "PM10": 0,
+      "NO": 0,
+      "NO2": 0,
+      "NOx": 0,
+      "NH3": 0,
+      "CO": 0,
+      "SO2": 0,
+      "O3": 0,
+      "Benzene": 0,
+      "Toluene": 0,
+      "Xylene": 0
+    },
+    "negative_measurements_set_missing": {
+      "AQI": 0,
+      "PM2.5": 0,
+      "PM10": 0,
+      "NO": 0,
+      "NO2": 0,
+      "NOx": 0,
+      "NH3": 0,
+      "CO": 0,
+      "SO2": 0,
+      "O3": 0,
+      "Benzene": 0,
+      "Toluene": 0,
+      "Xylene": 0
+    },
+    "cleaned_shape": [
+      29531,
+      21
+    ],
+    "cleaned_memory_bytes": 11656067,
+    "cleaned_missing_values": {
+      "City": 0,
+      "Date": 0,
+      "PM2.5": 4598,
+      "PM10": 11140,
+      "NO": 3582,
+      "NO2": 3585,
+      "NOx": 4185,
+      "NH3": 10328,
+      "CO": 2059,
+      "SO2": 3854,
+      "O3": 4022,
+      "Benzene": 5623,
+      "Toluene": 8041,
+      "Xylene": 18109,
+      "AQI": 4681,
+      "AQI_Bucket": 4681,
+      "Year": 0,
+      "Month": 0,
+      "MonthName": 0,
+      "Season": 0,
+      "AQI_Category": 4681
+    },
+    "cleaned_dtypes": {
+      "City": "object",
+      "Date": "datetime64[ns]",
+      "PM2.5": "float64",
+      "PM10": "float64",
+      "NO": "float64",
+      "NO2": "float64",
+      "NOx": "float64",
+      "NH3": "float64",
+      "CO": "float64",
+      "SO2": "float64",
+      "O3": "float64",
+      "Benzene": "float64",
+      "Toluene": "float64",
+      "Xylene": "float64",
+      "AQI": "float64",
+      "AQI_Bucket": "object",
+      "Year": "int16",
+      "Month": "int8",
+      "MonthName": "object",
+      "Season": "object",
+      "AQI_Category": "string"
+    },
+    "potential_iqr_outliers_retained": {
+      "AQI": {
+        "low": 0,
+        "high": 1358
+      },
+      "PM2.5": {
+        "low": 0,
+        "high": 1982
+      },
+      "PM10": {
+        "low": 0,
+        "high": 1057
+      },
+      "NO": {
+        "low": 0,
+        "high": 2459
+      },
+      "NO2": {
+        "low": 0,
+        "high": 1188
+      },
+      "NOx": {
+        "low": 0,
+        "high": 1868
+      },
+      "NH3": {
+        "low": 0,
+        "high": 1015
+      },
+      "CO": {
+        "low": 0,
+        "high": 2475
+      },
+      "SO2": {
+        "low": 0,
+        "high": 2578
+      },
+      "O3": {
+        "low": 0,
+        "high": 713
+      },
+      "Benzene": {
+        "low": 0,
+        "high": 1668
+      },
+      "Toluene": {
+        "low": 0,
+        "high": 2427
+      },
+      "Xylene": {
+        "low": 0,
+        "high": 1119
+      }
+    },
+    "non_missing_aqi_above_500": 543,
+    "date_min": "2015-01-01",
+    "date_max": "2020-07-01",
+    "city_count": 26,
+    "cities": [
+      "Ahmedabad",
+      "Aizawl",
+      "Amaravati",
+      "Amritsar",
+      "Bengaluru",
+      "Bhopal",
+      "Brajrajnagar",
+      "Chandigarh",
+      "Chennai",
+      "Coimbatore",
+      "Delhi",
+      "Ernakulam",
+      "Gurugram",
+      "Guwahati",
+      "Hyderabad",
+      "Jaipur",
+      "Jorapokhar",
+      "Kochi",
+      "Kolkata",
+      "Lucknow",
+      "Mumbai",
+      "Patna",
+      "Shillong",
+      "Talcher",
+      "Thiruvananthapuram",
+      "Visakhapatnam"
+    ],
+    "station_data_available": false
+  },
+  "aqi_descriptive_statistics": {
+    "count": 24850,
+    "mean": 166.464,
+    "median": 118.0,
+    "std": 140.697,
+    "minimum": 13.0,
+    "maximum": 2049.0
+  },
+  "city_ranking_min_observations": 30,
+  "city_ranking": [
+    {
+      "City": "Ahmedabad",
+      "mean_aqi": 452.12293853073464,
+      "median_aqi": 384.5,
+      "std_aqi": 311.7295529896266,
+      "aqi_observations": 1334
+    },
+    {
+      "City": "Delhi",
+      "mean_aqi": 259.48774387193595,
+      "median_aqi": 257.0,
+      "std_aqi": 119.53733265704558,
+      "aqi_observations": 1999
+    },
+    {
+      "City": "Patna",
+      "mean_aqi": 240.7820424948595,
+      "median_aqi": 215.0,
+      "std_aqi": 122.34169999061456,
+      "aqi_observations": 1459
+    },
+    {
+      "City": "Gurugram",
+      "mean_aqi": 225.12388162422573,
+      "median_aqi": 208.0,
+      "std_aqi": 119.9432306642096,
+      "aqi_observations": 1453
+    },
+    {
+      "City": "Lucknow",
+      "mean_aqi": 217.973058637084,
+      "median_aqi": 198.0,
+      "std_aqi": 116.96278754904178,
+      "aqi_observations": 1893
+    },
+    {
+      "City": "Talcher",
+      "mean_aqi": 172.88681948424068,
+      "median_aqi": 128.5,
+      "std_aqi": 104.8679846374548,
+      "aqi_observations": 698
+    },
+    {
+      "City": "Jorapokhar",
+      "mean_aqi": 159.25162127107652,
+      "median_aqi": 133.0,
+      "std_aqi": 84.69868047756584,
+      "aqi_observations": 771
+    },
+    {
+      "City": "Brajrajnagar",
+      "mean_aqi": 150.2805049088359,
+      "median_aqi": 122.0,
+      "std_aqi": 70.37024774920177,
+      "aqi_observations": 713
+    },
+    {
+      "City": "Kolkata",
+      "mean_aqi": 140.56631299734747,
+      "median_aqi": 94.0,
+      "std_aqi": 104.49253316791962,
+      "aqi_observations": 754
+    },
+    {
+      "City": "Guwahati",
+      "mean_aqi": 140.11111111111111,
+      "median_aqi": 98.0,
+      "std_aqi": 112.75517967840538,
+      "aqi_observations": 495
+    },
+    {
+      "City": "Jaipur",
+      "mean_aqi": 133.67915904936015,
+      "median_aqi": 122.0,
+      "std_aqi": 54.309340533572296,
+      "aqi_observations": 1094
+    },
+    {
+      "City": "Bhopal",
+      "mean_aqi": 132.8273381294964,
+      "median_aqi": 120.0,
+      "std_aqi": 56.00082877900824,
+      "aqi_observations": 278
+    },
+    {
+      "City": "Amritsar",
+      "mean_aqi": 119.92095914742451,
+      "median_aqi": 101.0,
+      "std_aqi": 76.96767555489546,
+      "aqi_observations": 1126
+    },
+    {
+      "City": "Visakhapatnam",
+      "mean_aqi": 117.26985482493595,
+      "median_aqi": 106.0,
+      "std_aqi": 54.89166273215153,
+      "aqi_observations": 1171
+    },
+    {
+      "City": "Chennai",
+      "mean_aqi": 114.50265392781316,
+      "median_aqi": 100.0,
+      "std_aqi": 51.967099087172826,
+      "aqi_observations": 1884
+    },
+    {
+      "City": "Hyderabad",
+      "mean_aqi": 109.20744680851064,
+      "median_aqi": 104.0,
+      "std_aqi": 53.142708528968775,
+      "aqi_observations": 1880
+    },
+    {
+      "City": "Mumbai",
+      "mean_aqi": 105.35225806451614,
+      "median_aqi": 91.0,
+      "std_aqi": 47.4064403428461,
+      "aqi_observations": 775
+    },
+    {
+      "City": "Kochi",
+      "mean_aqi": 104.28481012658227,
+      "median_aqi": 99.0,
+      "std_aqi": 34.04831557178448,
+      "aqi_observations": 158
+    },
+    {
+      "City": "Chandigarh",
+      "mean_aqi": 96.49832775919732,
+      "median_aqi": 82.0,
+      "std_aqi": 57.180825538590874,
+      "aqi_observations": 299
+    },
+    {
+      "City": "Amaravati",
+      "mean_aqi": 95.29964328180738,
+      "median_aqi": 78.0,
+      "std_aqi": 56.061408612225314,
+      "aqi_observations": 841
+    },
+    {
+      "City": "Bengaluru",
+      "mean_aqi": 94.31832460732984,
+      "median_aqi": 86.0,
+      "std_aqi": 39.91493350265136,
+      "aqi_observations": 1910
+    },
+    {
+      "City": "Ernakulam",
+      "mean_aqi": 92.359477124183,
+      "median_aqi": 94.0,
+      "std_aqi": 19.387874119735176,
+      "aqi_observations": 153
+    },
+    {
+      "City": "Thiruvananthapuram",
+      "mean_aqi": 75.87832699619771,
+      "median_aqi": 68.0,
+      "std_aqi": 28.39617819555504,
+      "aqi_observations": 1052
+    },
+    {
+      "City": "Coimbatore",
+      "mean_aqi": 73.02325581395348,
+      "median_aqi": 75.0,
+      "std_aqi": 18.063849661338235,
+      "aqi_observations": 344
+    },
+    {
+      "City": "Shillong",
+      "mean_aqi": 53.795121951219514,
+      "median_aqi": 48.0,
+      "std_aqi": 28.40286121339899,
+      "aqi_observations": 205
+    },
+    {
+      "City": "Aizawl",
+      "mean_aqi": 34.765765765765764,
+      "median_aqi": 23.0,
+      "std_aqi": 19.96995696037378,
+      "aqi_observations": 111
+    }
+  ],
+  "city_ranking_within_0_500": [
+    {
+      "City": "Ahmedabad",
+      "mean_aqi": 291.71908893709326,
+      "median_aqi": 290.5,
+      "aqi_observations": 922
+    },
+    {
+      "City": "Delhi",
+      "mean_aqi": 252.1050743208611,
+      "median_aqi": 253.0,
+      "aqi_observations": 1951
+    },
+    {
+      "City": "Patna",
+      "mean_aqi": 235.55299860529985,
+      "median_aqi": 210.5,
+      "aqi_observations": 1434
+    },
+    {
+      "City": "Gurugram",
+      "mean_aqi": 219.40740740740742,
+      "median_aqi": 206.0,
+      "aqi_observations": 1431
+    },
+    {
+      "City": "Lucknow",
+      "mean_aqi": 215.19382321618744,
+      "median_aqi": 197.0,
+      "aqi_observations": 1878
+    },
+    {
+      "City": "Talcher",
+      "mean_aqi": 170.828530259366,
+      "median_aqi": 128.0,
+      "aqi_observations": 694
+    },
+    {
+      "City": "Jorapokhar",
+      "mean_aqi": 155.58507853403142,
+      "median_aqi": 132.0,
+      "aqi_observations": 764
+    },
+    {
+      "City": "Brajrajnagar",
+      "mean_aqi": 150.2805049088359,
+      "median_aqi": 122.0,
+      "aqi_observations": 713
+    },
+    {
+      "City": "Kolkata",
+      "mean_aqi": 140.56631299734747,
+      "median_aqi": 94.0,
+      "aqi_observations": 754
+    },
+    {
+      "City": "Guwahati",
+      "mean_aqi": 137.04056795131845,
+      "median_aqi": 98.0,
+      "aqi_observations": 493
+    },
+    {
+      "City": "Jaipur",
+      "mean_aqi": 133.67915904936015,
+      "median_aqi": 122.0,
+      "aqi_observations": 1094
+    },
+    {
+      "City": "Bhopal",
+      "mean_aqi": 132.8273381294964,
+      "median_aqi": 120.0,
+      "aqi_observations": 278
+    },
+    {
+      "City": "Amritsar",
+      "mean_aqi": 117.82174688057042,
+      "median_aqi": 101.0,
+      "aqi_observations": 1122
+    },
+    {
+      "City": "Visakhapatnam",
+      "mean_aqi": 117.26985482493595,
+      "median_aqi": 106.0,
+      "aqi_observations": 1171
+    },
+    {
+      "City": "Chennai",
+      "mean_aqi": 114.50265392781316,
+      "median_aqi": 100.0,
+      "aqi_observations": 1884
+    },
+    {
+      "City": "Hyderabad",
+      "mean_aqi": 108.15565031982942,
+      "median_aqi": 104.0,
+      "aqi_observations": 1876
+    },
+    {
+      "City": "Mumbai",
+      "mean_aqi": 105.35225806451614,
+      "median_aqi": 91.0,
+      "aqi_observations": 775
+    },
+    {
+      "City": "Kochi",
+      "mean_aqi": 104.28481012658227,
+      "median_aqi": 99.0,
+      "aqi_observations": 158
+    },
+    {
+      "City": "Chandigarh",
+      "mean_aqi": 96.49832775919732,
+      "median_aqi": 82.0,
+      "aqi_observations": 299
+    },
+    {
+      "City": "Amaravati",
+      "mean_aqi": 95.29964328180738,
+      "median_aqi": 78.0,
+      "aqi_observations": 841
+    },
+    {
+      "City": "Bengaluru",
+      "mean_aqi": 94.31832460732984,
+      "median_aqi": 86.0,
+      "aqi_observations": 1910
+    },
+    {
+      "City": "Ernakulam",
+      "mean_aqi": 92.359477124183,
+      "median_aqi": 94.0,
+      "aqi_observations": 153
+    },
+    {
+      "City": "Thiruvananthapuram",
+      "mean_aqi": 75.87832699619771,
+      "median_aqi": 68.0,
+      "aqi_observations": 1052
+    },
+    {
+      "City": "Coimbatore",
+      "mean_aqi": 73.02325581395348,
+      "median_aqi": 75.0,
+      "aqi_observations": 344
+    },
+    {
+      "City": "Shillong",
+      "mean_aqi": 53.795121951219514,
+      "median_aqi": 48.0,
+      "aqi_observations": 205
+    },
+    {
+      "City": "Aizawl",
+      "mean_aqi": 34.765765765765764,
+      "median_aqi": 23.0,
+      "aqi_observations": 111
+    }
+  ],
+  "city_summary_all": [
+    {
+      "City": "Ahmedabad",
+      "mean_aqi": 452.12293853073464,
+      "median_aqi": 384.5,
+      "std_aqi": 311.7295529896266,
+      "aqi_observations": 1334
+    },
+    {
+      "City": "Delhi",
+      "mean_aqi": 259.48774387193595,
+      "median_aqi": 257.0,
+      "std_aqi": 119.53733265704558,
+      "aqi_observations": 1999
+    },
+    {
+      "City": "Patna",
+      "mean_aqi": 240.7820424948595,
+      "median_aqi": 215.0,
+      "std_aqi": 122.34169999061456,
+      "aqi_observations": 1459
+    },
+    {
+      "City": "Gurugram",
+      "mean_aqi": 225.12388162422573,
+      "median_aqi": 208.0,
+      "std_aqi": 119.9432306642096,
+      "aqi_observations": 1453
+    },
+    {
+      "City": "Lucknow",
+      "mean_aqi": 217.973058637084,
+      "median_aqi": 198.0,
+      "std_aqi": 116.96278754904178,
+      "aqi_observations": 1893
+    },
+    {
+      "City": "Talcher",
+      "mean_aqi": 172.88681948424068,
+      "median_aqi": 128.5,
+      "std_aqi": 104.8679846374548,
+      "aqi_observations": 698
+    },
+    {
+      "City": "Jorapokhar",
+      "mean_aqi": 159.25162127107652,
+      "median_aqi": 133.0,
+      "std_aqi": 84.69868047756584,
+      "aqi_observations": 771
+    },
+    {
+      "City": "Brajrajnagar",
+      "mean_aqi": 150.2805049088359,
+      "median_aqi": 122.0,
+      "std_aqi": 70.37024774920177,
+      "aqi_observations": 713
+    },
+    {
+      "City": "Kolkata",
+      "mean_aqi": 140.56631299734747,
+      "median_aqi": 94.0,
+      "std_aqi": 104.49253316791962,
+      "aqi_observations": 754
+    },
+    {
+      "City": "Guwahati",
+      "mean_aqi": 140.11111111111111,
+      "median_aqi": 98.0,
+      "std_aqi": 112.75517967840538,
+      "aqi_observations": 495
+    },
+    {
+      "City": "Jaipur",
+      "mean_aqi": 133.67915904936015,
+      "median_aqi": 122.0,
+      "std_aqi": 54.309340533572296,
+      "aqi_observations": 1094
+    },
+    {
+      "City": "Bhopal",
+      "mean_aqi": 132.8273381294964,
+      "median_aqi": 120.0,
+      "std_aqi": 56.00082877900824,
+      "aqi_observations": 278
+    },
+    {
+      "City": "Amritsar",
+      "mean_aqi": 119.92095914742451,
+      "median_aqi": 101.0,
+      "std_aqi": 76.96767555489546,
+      "aqi_observations": 1126
+    },
+    {
+      "City": "Visakhapatnam",
+      "mean_aqi": 117.26985482493595,
+      "median_aqi": 106.0,
+      "std_aqi": 54.89166273215153,
+      "aqi_observations": 1171
+    },
+    {
+      "City": "Chennai",
+      "mean_aqi": 114.50265392781316,
+      "median_aqi": 100.0,
+      "std_aqi": 51.967099087172826,
+      "aqi_observations": 1884
+    },
+    {
+      "City": "Hyderabad",
+      "mean_aqi": 109.20744680851064,
+      "median_aqi": 104.0,
+      "std_aqi": 53.142708528968775,
+      "aqi_observations": 1880
+    },
+    {
+      "City": "Mumbai",
+      "mean_aqi": 105.35225806451614,
+      "median_aqi": 91.0,
+      "std_aqi": 47.4064403428461,
+      "aqi_observations": 775
+    },
+    {
+      "City": "Kochi",
+      "mean_aqi": 104.28481012658227,
+      "median_aqi": 99.0,
+      "std_aqi": 34.04831557178448,
+      "aqi_observations": 158
+    },
+    {
+      "City": "Chandigarh",
+      "mean_aqi": 96.49832775919732,
+      "median_aqi": 82.0,
+      "std_aqi": 57.180825538590874,
+      "aqi_observations": 299
+    },
+    {
+      "City": "Amaravati",
+      "mean_aqi": 95.29964328180738,
+      "median_aqi": 78.0,
+      "std_aqi": 56.061408612225314,
+      "aqi_observations": 841
+    },
+    {
+      "City": "Bengaluru",
+      "mean_aqi": 94.31832460732984,
+      "median_aqi": 86.0,
+      "std_aqi": 39.91493350265136,
+      "aqi_observations": 1910
+    },
+    {
+      "City": "Ernakulam",
+      "mean_aqi": 92.359477124183,
+      "median_aqi": 94.0,
+      "std_aqi": 19.387874119735176,
+      "aqi_observations": 153
+    },
+    {
+      "City": "Thiruvananthapuram",
+      "mean_aqi": 75.87832699619771,
+      "median_aqi": 68.0,
+      "std_aqi": 28.39617819555504,
+      "aqi_observations": 1052
+    },
+    {
+      "City": "Coimbatore",
+      "mean_aqi": 73.02325581395348,
+      "median_aqi": 75.0,
+      "std_aqi": 18.063849661338235,
+      "aqi_observations": 344
+    },
+    {
+      "City": "Shillong",
+      "mean_aqi": 53.795121951219514,
+      "median_aqi": 48.0,
+      "std_aqi": 28.40286121339899,
+      "aqi_observations": 205
+    },
+    {
+      "City": "Aizawl",
+      "mean_aqi": 34.765765765765764,
+      "median_aqi": 23.0,
+      "std_aqi": 19.96995696037378,
+      "aqi_observations": 111
+    }
+  ],
+  "aqi_category_distribution": [
+    {
+      "category": "Good",
+      "observations": 1341,
+      "percentage": 5.396378269617706
+    },
+    {
+      "category": "Satisfactory",
+      "observations": 8224,
+      "percentage": 33.09456740442656
+    },
+    {
+      "category": "Moderate",
+      "observations": 8829,
+      "percentage": 35.52917505030181
+    },
+    {
+      "category": "Poor",
+      "observations": 2781,
+      "percentage": 11.191146881287727
+    },
+    {
+      "category": "Very Poor",
+      "observations": 2337,
+      "percentage": 9.404426559356137
+    },
+    {
+      "category": "Severe",
+      "observations": 795,
+      "percentage": 3.199195171026157
+    },
+    {
+      "category": "Above CPCB scale",
+      "observations": 543,
+      "percentage": 2.1851106639839033
+    }
+  ],
+  "monthly_aqi": [
+    {
+      "Month": 1,
+      "month_name": "Jan",
+      "mean_aqi": 231.67491826249417,
+      "observations": 2141
+    },
+    {
+      "Month": 2,
+      "month_name": "Feb",
+      "mean_aqi": 202.90519730510107,
+      "observations": 2078
+    },
+    {
+      "Month": 3,
+      "month_name": "Mar",
+      "mean_aqi": 164.73528147829825,
+      "observations": 2327
+    },
+    {
+      "Month": 4,
+      "month_name": "Apr",
+      "mean_aqi": 143.35511982570807,
+      "observations": 2295
+    },
+    {
+      "Month": 5,
+      "month_name": "May",
+      "mean_aqi": 135.4895790764201,
+      "observations": 2447
+    },
+    {
+      "Month": 6,
+      "month_name": "Jun",
+      "mean_aqi": 120.19837883959045,
+      "observations": 2344
+    },
+    {
+      "Month": 7,
+      "month_name": "Jul",
+      "mean_aqi": 111.85457516339869,
+      "observations": 1836
+    },
+    {
+      "Month": 8,
+      "month_name": "Aug",
+      "mean_aqi": 113.61317567567568,
+      "observations": 1776
+    },
+    {
+      "Month": 9,
+      "month_name": "Sep",
+      "mean_aqi": 115.19180421172453,
+      "observations": 1757
+    },
+    {
+      "Month": 10,
+      "month_name": "Oct",
+      "mean_aqi": 188.61355214399154,
+      "observations": 1889
+    },
+    {
+      "Month": 11,
+      "month_name": "Nov",
+      "mean_aqi": 241.68130165289256,
+      "observations": 1936
+    },
+    {
+      "Month": 12,
+      "month_name": "Dec",
+      "mean_aqi": 227.08498023715416,
+      "observations": 2024
+    }
+  ],
+  "seasonal_aqi": [
+    {
+      "Season": "Winter",
+      "mean_aqi": 220.61076405574244,
+      "observations": 6243
+    },
+    {
+      "Season": "Summer",
+      "mean_aqi": 147.67039185174707,
+      "observations": 7069
+    },
+    {
+      "Season": "Monsoon",
+      "mean_aqi": 115.55542590431739,
+      "observations": 7713
+    },
+    {
+      "Season": "Post-monsoon",
+      "mean_aqi": 215.47346405228757,
+      "observations": 3825
+    }
+  ],
+  "yearly_aqi": [
+    {
+      "Year": 2015,
+      "mean_aqi": 212.4630541871921,
+      "observations": 1827
+    },
+    {
+      "Year": 2016,
+      "mean_aqi": 197.150019432569,
+      "observations": 2573
+    },
+    {
+      "Year": 2017,
+      "mean_aqi": 181.47278911564626,
+      "observations": 3234
+    },
+    {
+      "Year": 2018,
+      "mean_aqi": 182.68431167016072,
+      "observations": 5724
+    },
+    {
+      "Year": 2019,
+      "mean_aqi": 156.51817281855466,
+      "observations": 7071
+    },
+    {
+      "Year": 2020,
+      "mean_aqi": 113.52069667496042,
+      "observations": 4421
+    }
+  ],
+  "pollutant_means": {
+    "PM2.5": 67.451,
+    "PM10": 118.127,
+    "NO": 17.575,
+    "NO2": 28.561,
+    "NOx": 32.309,
+    "NH3": 23.483,
+    "CO": 2.249,
+    "SO2": 14.532,
+    "O3": 34.491,
+    "Benzene": 3.281,
+    "Toluene": 8.701,
+    "Xylene": 3.07
+  },
+  "correlations_minimum_pair_count": 30,
+  "correlations": [
+    {
+      "variable_1": "AQI",
+      "variable_2": "PM2.5",
+      "correlation": 0.659,
+      "pair_count": 24172
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "PM10",
+      "correlation": 0.803,
+      "pair_count": 17764
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "NO",
+      "correlation": 0.452,
+      "pair_count": 24463
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "NO2",
+      "correlation": 0.537,
+      "pair_count": 24459
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "NOx",
+      "correlation": 0.486,
+      "pair_count": 22993
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "NH3",
+      "correlation": 0.252,
+      "pair_count": 18314
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "CO",
+      "correlation": 0.683,
+      "pair_count": 24405
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "SO2",
+      "correlation": 0.491,
+      "pair_count": 24245
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "O3",
+      "correlation": 0.199,
+      "pair_count": 24043
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "Benzene",
+      "correlation": 0.044,
+      "pair_count": 21315
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "Toluene",
+      "correlation": 0.28,
+      "pair_count": 19024
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "Xylene",
+      "correlation": 0.166,
+      "pair_count": 9478
+    },
+    {
+      "variable_1": "PM2.5",
+      "variable_2": "SO2",
+      "correlation": 0.132,
+      "pair_count": 24428
+    },
+    {
+      "variable_1": "PM2.5",
+      "variable_2": "Toluene",
+      "correlation": 0.117,
+      "pair_count": 19378
+    },
+    {
+      "variable_1": "PM2.5",
+      "variable_2": "Xylene",
+      "correlation": 0.115,
+      "pair_count": 9660
+    },
+    {
+      "variable_1": "PM10",
+      "variable_2": "PM2.5",
+      "correlation": 0.846,
+      "pair_count": 17632
+    },
+    {
+      "variable_1": "PM10",
+      "variable_2": "SO2",
+      "correlation": 0.257,
+      "pair_count": 17889
+    },
+    {
+      "variable_1": "PM10",
+      "variable_2": "Toluene",
+      "correlation": 0.169,
+      "pair_count": 13061
+    },
+    {
+      "variable_1": "PM10",
+      "variable_2": "Xylene",
+      "correlation": 0.082,
+      "pair_count": 7314
+    },
+    {
+      "variable_1": "NO",
+      "variable_2": "PM2.5",
+      "correlation": 0.433,
+      "pair_count": 24582
+    },
+    {
+      "variable_1": "NO",
+      "variable_2": "PM10",
+      "correlation": 0.502,
+      "pair_count": 18094
+    },
+    {
+      "variable_1": "NO",
+      "variable_2": "NO2",
+      "correlation": 0.478,
+      "pair_count": 25782
+    },
+    {
+      "variable_1": "NO",
+      "variable_2": "NOx",
+      "correlation": 0.795,
+      "pair_count": 24104
+    },
+    {
+      "variable_1": "NO",
+      "variable_2": "SO2",
+      "correlation": 0.17,
+      "pair_count": 25334
+    },
+    {
+      "variable_1": "NO",
+      "variable_2": "O3",
+      "correlation": 0.015,
+      "pair_count": 25215
+    },
+    {
+      "variable_1": "NO",
+      "variable_2": "Toluene",
+      "correlation": 0.151,
+      "pair_count": 19903
+    },
+    {
+      "variable_1": "NO",
+      "variable_2": "Xylene",
+      "correlation": 0.094,
+      "pair_count": 9989
+    },
+    {
+      "variable_1": "NO2",
+      "variable_2": "PM2.5",
+      "correlation": 0.351,
+      "pair_count": 24556
+    },
+    {
+      "variable_1": "NO2",
+      "variable_2": "PM10",
+      "correlation": 0.464,
+      "pair_count": 18085
+    },
+    {
+      "variable_1": "NO2",
+      "variable_2": "NOx",
+      "correlation": 0.628,
+      "pair_count": 24003
+    },
+    {
+      "variable_1": "NO2",
+      "variable_2": "SO2",
+      "correlation": 0.392,
+      "pair_count": 25339
+    },
+    {
+      "variable_1": "NO2",
+      "variable_2": "O3",
+      "correlation": 0.293,
+      "pair_count": 25220
+    },
+    {
+      "variable_1": "NO2",
+      "variable_2": "Toluene",
+      "correlation": 0.274,
+      "pair_count": 19853
+    },
+    {
+      "variable_1": "NO2",
+      "variable_2": "Xylene",
+      "correlation": 0.172,
+      "pair_count": 9905
+    },
+    {
+      "variable_1": "NOx",
+      "variable_2": "PM2.5",
+      "correlation": 0.437,
+      "pair_count": 23463
+    },
+    {
+      "variable_1": "NOx",
+      "variable_2": "PM10",
+      "correlation": 0.528,
+      "pair_count": 17105
+    },
+    {
+      "variable_1": "NOx",
+      "variable_2": "SO2",
+      "correlation": 0.238,
+      "pair_count": 23737
+    },
+    {
+      "variable_1": "NOx",
+      "variable_2": "O3",
+      "correlation": 0.093,
+      "pair_count": 23568
+    },
+    {
+      "variable_1": "NOx",
+      "variable_2": "Toluene",
+      "correlation": 0.189,
+      "pair_count": 20171
+    },
+    {
+      "variable_1": "NOx",
+      "variable_2": "Xylene",
+      "correlation": 0.087,
+      "pair_count": 10825
+    },
+    {
+      "variable_1": "NH3",
+      "variable_2": "PM2.5",
+      "correlation": 0.275,
+      "pair_count": 18289
+    },
+    {
+      "variable_1": "NH3",
+      "variable_2": "PM10",
+      "correlation": 0.377,
+      "pair_count": 16302
+    },
+    {
+      "variable_1": "NH3",
+      "variable_2": "NO",
+      "correlation": 0.186,
+      "pair_count": 18964
+    },
+    {
+      "variable_1": "NH3",
+      "variable_2": "NO2",
+      "correlation": 0.235,
+      "pair_count": 18960
+    },
+    {
+      "variable_1": "NH3",
+      "variable_2": "NOx",
+      "correlation": 0.166,
+      "pair_count": 17997
+    },
+    {
+      "variable_1": "NH3",
+      "variable_2": "SO2",
+      "correlation": -0.039,
+      "pair_count": 18700
+    },
+    {
+      "variable_1": "NH3",
+      "variable_2": "O3",
+      "correlation": 0.095,
+      "pair_count": 18642
+    },
+    {
+      "variable_1": "NH3",
+      "variable_2": "Toluene",
+      "correlation": 0.013,
+      "pair_count": 14397
+    },
+    {
+      "variable_1": "NH3",
+      "variable_2": "Xylene",
+      "correlation": -0.02,
+      "pair_count": 6953
+    },
+    {
+      "variable_1": "CO",
+      "variable_2": "PM2.5",
+      "correlation": 0.09,
+      "pair_count": 24563
+    },
+    {
+      "variable_1": "CO",
+      "variable_2": "PM10",
+      "correlation": 0.113,
+      "pair_count": 18020
+    },
+    {
+      "variable_1": "CO",
+      "variable_2": "NO",
+      "correlation": 0.213,
+      "pair_count": 25520
+    },
+    {
+      "variable_1": "CO",
+      "variable_2": "NO2",
+      "correlation": 0.357,
+      "pair_count": 25486
+    },
+    {
+      "variable_1": "CO",
+      "variable_2": "NOx",
+      "correlation": 0.227,
+      "pair_count": 25223
+    },
+    {
+      "variable_1": "CO",
+      "variable_2": "NH3",
+      "correlation": 0.105,
+      "pair_count": 18811
+    },
+    {
+      "variable_1": "CO",
+      "variable_2": "SO2",
+      "correlation": 0.49,
+      "pair_count": 25224
+    },
+    {
+      "variable_1": "CO",
+      "variable_2": "O3",
+      "correlation": 0.042,
+      "pair_count": 25055
+    },
+    {
+      "variable_1": "CO",
+      "variable_2": "Toluene",
+      "correlation": 0.278,
+      "pair_count": 21188
+    },
+    {
+      "variable_1": "CO",
+      "variable_2": "Xylene",
+      "correlation": 0.155,
+      "pair_count": 11206
+    },
+    {
+      "variable_1": "SO2",
+      "variable_2": "Toluene",
+      "correlation": 0.296,
+      "pair_count": 19602
+    },
+    {
+      "variable_1": "SO2",
+      "variable_2": "Xylene",
+      "correlation": 0.251,
+      "pair_count": 9823
+    },
+    {
+      "variable_1": "O3",
+      "variable_2": "PM2.5",
+      "correlation": 0.161,
+      "pair_count": 24181
+    },
+    {
+      "variable_1": "O3",
+      "variable_2": "PM10",
+      "correlation": 0.245,
+      "pair_count": 17837
+    },
+    {
+      "variable_1": "O3",
+      "variable_2": "SO2",
+      "correlation": 0.162,
+      "pair_count": 24960
+    },
+    {
+      "variable_1": "O3",
+      "variable_2": "Toluene",
+      "correlation": 0.13,
+      "pair_count": 19443
+    },
+    {
+      "variable_1": "O3",
+      "variable_2": "Xylene",
+      "correlation": 0.111,
+      "pair_count": 9678
+    },
+    {
+      "variable_1": "Benzene",
+      "variable_2": "PM2.5",
+      "correlation": 0.024,
+      "pair_count": 21782
+    },
+    {
+      "variable_1": "Benzene",
+      "variable_2": "PM10",
+      "correlation": 0.022,
+      "pair_count": 15404
+    },
+    {
+      "variable_1": "Benzene",
+      "variable_2": "NO",
+      "correlation": 0.036,
+      "pair_count": 22178
+    },
+    {
+      "variable_1": "Benzene",
+      "variable_2": "NO2",
+      "correlation": 0.025,
+      "pair_count": 22096
+    },
+    {
+      "variable_1": "Benzene",
+      "variable_2": "NOx",
+      "correlation": 0.039,
+      "pair_count": 22518
+    },
+    {
+      "variable_1": "Benzene",
+      "variable_2": "NH3",
+      "correlation": -0.016,
+      "pair_count": 16140
+    },
+    {
+      "variable_1": "Benzene",
+      "variable_2": "CO",
+      "correlation": 0.062,
+      "pair_count": 23604
+    },
+    {
+      "variable_1": "Benzene",
+      "variable_2": "SO2",
+      "correlation": 0.036,
+      "pair_count": 21911
+    },
+    {
+      "variable_1": "Benzene",
+      "variable_2": "O3",
+      "correlation": 0.02,
+      "pair_count": 21824
+    },
+    {
+      "variable_1": "Benzene",
+      "variable_2": "Toluene",
+      "correlation": 0.739,
+      "pair_count": 21079
+    },
+    {
+      "variable_1": "Benzene",
+      "variable_2": "Xylene",
+      "correlation": 0.415,
+      "pair_count": 11418
+    },
+    {
+      "variable_1": "Toluene",
+      "variable_2": "Xylene",
+      "correlation": 0.421,
+      "pair_count": 11420
+    }
+  ],
+  "correlations_with_aqi": [
+    {
+      "variable_1": "AQI",
+      "variable_2": "PM10",
+      "correlation": 0.803,
+      "pair_count": 17764
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "CO",
+      "correlation": 0.683,
+      "pair_count": 24405
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "PM2.5",
+      "correlation": 0.659,
+      "pair_count": 24172
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "NO2",
+      "correlation": 0.537,
+      "pair_count": 24459
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "SO2",
+      "correlation": 0.491,
+      "pair_count": 24245
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "NOx",
+      "correlation": 0.486,
+      "pair_count": 22993
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "NO",
+      "correlation": 0.452,
+      "pair_count": 24463
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "Toluene",
+      "correlation": 0.28,
+      "pair_count": 19024
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "NH3",
+      "correlation": 0.252,
+      "pair_count": 18314
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "O3",
+      "correlation": 0.199,
+      "pair_count": 24043
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "Xylene",
+      "correlation": 0.166,
+      "pair_count": 9478
+    },
+    {
+      "variable_1": "AQI",
+      "variable_2": "Benzene",
+      "correlation": 0.044,
+      "pair_count": 21315
+    }
+  ],
+  "interpretation_note": "Descriptive associations only; Pearson correlation does not establish causation. Each correlation uses pairwise complete values and requires at least 30 pairs.",
+  "generated_figures": [
+    "C:\\Users\\ADMIN\\Desktop\\Dav\\figures\\aqi_daily_trend.png",
+    "C:\\Users\\ADMIN\\Desktop\\Dav\\figures\\city_mean_aqi.png",
+    "C:\\Users\\ADMIN\\Desktop\\Dav\\figures\\monthly_aqi.png",
+    "C:\\Users\\ADMIN\\Desktop\\Dav\\figures\\seasonal_aqi.png",
+    "C:\\Users\\ADMIN\\Desktop\\Dav\\figures\\yearly_aqi.png",
+    "C:\\Users\\ADMIN\\Desktop\\Dav\\figures\\aqi_categories.png",
+    "C:\\Users\\ADMIN\\Desktop\\Dav\\figures\\pollutant_correlation.png",
+    "C:\\Users\\ADMIN\\Desktop\\Dav\\figures\\city_aqi_map.png",
+    "C:\\Users\\ADMIN\\Desktop\\Dav\\figures\\dashboard_mockup.png"
+  ]
+}
